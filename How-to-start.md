@@ -1,9 +1,9 @@
-# How to get code from https://github.com/rfwfa/supermaster
+### How to get code from https://github.com/rfwfa/supermaster
 
 * 1. Download zip file and extract to your workplace
 * 2. Install git, go to your workplace, run in command line "git clone  https://github.com/rfwfa/supermaster.git
 
-# How to get access to commit in https://github.com/rfwfa/supermaster
+### How to get access to commit in https://github.com/rfwfa/supermaster
 
 - Public your github's nick_name in https://russianautomation.slack.com/archives/pm
 - I will add you as Collaborator in rfwfa/supermaster
