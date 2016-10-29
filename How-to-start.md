@@ -34,7 +34,7 @@ nothing to commit, working directory clean
 
 `git checkout -b your_team_#` #create new local branch based on master. Switched to a new branch your_team_#
 
-### Paset your final code (files). 
+### Posp your final code (files). 
 You can add this dir in LiClipce and past yor changes in files, delete or create new dir/files.
 
 The best practice is running Python style guide checker like a pylint - https://www.pylint.org  or pep8 - https://pypi.python.org/pypi/pep8 before do commit in repository
