@@ -1,7 +1,8 @@
 ### How to get code from https://github.com/rfwfa/supermaster
 
 * 1. Download zip file and extract to your workplace
-* 2. Install git, go to your workplace, run in command line "git clone  https://github.com/rfwfa/supermaster.git
+* 2. Install git, go to your workplace, run in command line
+`git clone https://github.com/rfwfa/supermaster.git`
 
 ### How to get access to commit in https://github.com/rfwfa/supermaster
 
