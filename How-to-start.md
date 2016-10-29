@@ -5,18 +5,20 @@
 `git clone https://github.com/rfwfa/supermaster.git`
 
 ### How to get access to commit in https://github.com/rfwfa/supermaster
+(flow can be changed)
 
-- Public your github's nick_name in https://russianautomation.slack.com/archives/pm
-- I will add you as Collaborator in rfwfa/supermaster
-- You will get an invitation on your email, accept the invitation
-- On your Ubuntu with LiClipce
+* Public your github's nick_name in https://russianautomation.slack.com/archives/pm
+* PM's will approve you and will give me know
+* I will add you as Collaborator in rfwfa/supermaster
+* You will get an invitation on your email, accept the invitation
+* On your Ubuntu with LiClipce
   - install git `sudo apt-get install git`
   - go to ~/workspace or other dir there your projects are placed
   - run code below
 
-`https://github.com/rfwfa/supermaster` #clone repository
+`git clone https://github.com/rfwfa/supermaster` #clone repository
 
-`supermaster`
+`cd supermaster`
 
 `git status` #get status
 
