@@ -7,7 +7,7 @@
 ### How to get access to commit in https://github.com/rfwfa/supermaster
 (flow can be changed)
 
-* Public your github's nick_name in https://russianautomation.slack.com/archives/pm
+* Public your github's nick_name in https://russianautomation.slack.com/archives/pm and CC @korvinca
 * PM's will approve you and will give me know
 * I will add you as Collaborator in rfwfa/supermaster
 * You will get an invitation on your email, accept the invitation
