@@ -22,8 +22,8 @@ Configure Bugzilla to use db "bugs" created above. NOTe: It is OK to use prepack
 
 PLEASE: Save yourself a time, make a snapshot of your Guest machine in Virtual Box.
 
-1 - if you get lost, you can always roll back to safety.
+1. if you get lost, you can always roll back to safety.
 
 2. You can cheat and share images with installed software with each other.
 
-2.A Don't forget to create a generic user for that :) I'm sure you don't want to share your favorite password.
+2. A Don't forget to create a generic user for that :) I'm sure you don't want to share your favorite password.
