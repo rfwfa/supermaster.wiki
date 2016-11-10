@@ -32,7 +32,7 @@ nothing to commit, working directory clean
 
   origin/master
 
-`git checkout -b your_team_#` #create new local branch based on master. Switched to a new branch your_team_#
+`git checkout -b team#` #create new local branch based on master. Switched to a new branch your_team_#
 
 ### Posp your final code (files). 
 You can add this dir in LiClipce and past yor changes in files, delete or create new dir/files.
