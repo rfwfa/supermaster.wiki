@@ -2,19 +2,23 @@
 
 2. On the host OS: install mySql Workbench (it has to be able to connect to DB after we're done with 1)
 
-Note: use '123' as a password (quotes omitting) in order to have the same env across all of us.
+    Note: use '123' as a password (quotes omitting) in order to have the same env across all of us.
 
 3. In mySql: Create Schema (db) "bugs". Create user "bugs" and grant him all the rights for the schema "bugs". Yes, password to identify user by is "123" :)
 
-3. On Guest Ubuntu: Install Bugzilla and Testopia. Resolve all the perl libraries missing dependencies in the process. 
+3*. On Guest Ubuntu: Install Bugzilla and Testopia. Resolve all the perl libraries missing dependencies in the process. 
 
 Configure Bugzilla to use db "bugs" created above. NOTe: It is OK to use prepackaged tarballs if you prefer.
 
-4. * If you are bored and feeling mighty afterwards:
+***
+
+4*. If you are bored and feeling mighty afterwards:
 
 4.1 On the Guest Ubuntu: Install Postfix
 
 4.2 On the Guest Ubuntu: install Dovecot
+
+***
 
 PLEASE: Save yourself a time, make a snapshot of your Guest machine in Virtual Box.
 
